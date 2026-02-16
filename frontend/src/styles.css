@@ -1,0 +1,134 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  color: #1c2430;
+  background: #f5f7fa;
+}
+
+body {
+  margin: 0;
+}
+
+.layout {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.hero {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 14px rgba(17, 39, 69, 0.08);
+  margin-bottom: 1rem;
+}
+
+.eyebrow {
+  font-size: 0.95rem;
+  color: #38577f;
+  margin-bottom: 0.2rem;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0.2rem 0 0.5rem;
+}
+
+.session-msg {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.consent-msg {
+  margin-bottom: 1rem;
+}
+
+.primary-action,
+.link-action {
+  border: none;
+  border-radius: 8px;
+  padding: 0.65rem 0.95rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.primary-action {
+  background: #0f4c81;
+  color: #fff;
+}
+
+.link-action {
+  background: #e8edf3;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0.8rem;
+}
+
+.status-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 1px 8px rgba(26, 46, 76, 0.1);
+}
+
+.status-card header,
+.status-card footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.meaning {
+  font-weight: 600;
+  color: #243850;
+}
+
+.badge {
+  color: #fff;
+  padding: 0.25rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+}
+
+.state-green {
+  background: #2e7d32;
+}
+
+.state-yellow {
+  background: #b98000;
+}
+
+.state-red {
+  background: #b3261e;
+}
+
+.timeline {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 1px 8px rgba(26, 46, 76, 0.1);
+}
+
+.timeline li {
+  margin-bottom: 0.7rem;
+}
+
+@media (max-width: 640px) {
+  .layout {
+    padding: 0.6rem;
+  }
+
+  .hero,
+  .status-card,
+  .timeline {
+    padding: 0.9rem;
+  }
+
+  .session-msg {
+    font-size: 1rem;
+  }
+}

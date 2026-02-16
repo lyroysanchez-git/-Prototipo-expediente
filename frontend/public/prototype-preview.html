@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Preview Expediente Digital</title>
+  <style>
+    body{font-family:Inter,system-ui,sans-serif;background:#f5f7fa;margin:0;padding:1rem;color:#1c2430}
+    .layout{max-width:1100px;margin:0 auto}.hero,.card,.timeline{background:#fff;border-radius:12px;padding:1rem;box-shadow:0 1px 8px rgba(26,46,76,.1)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.7rem;margin-top:.8rem}
+    .badge{padding:.2rem .5rem;border-radius:999px;color:#fff;font-size:.8rem}.v{background:#2e7d32}.a{background:#b98000}.r{background:#b3261e}
+    .row{display:flex;justify-content:space-between;align-items:center;gap:.4rem}.msg{font-weight:600}.btn{background:#0f4c81;color:#fff;border:0;padding:.6rem .9rem;border-radius:8px}
+  </style>
+</head>
+<body>
+<div class="layout">
+  <section class="hero">
+    <small>Expediente Digital Ciudadano</small>
+    <h1>Hola, María Fernanda López</h1>
+    <p class="msg">Está ingresando con su identidad oficial mediante Firma Digital.</p>
+    <p>Con esta sesión usted autoriza la consulta interinstitucional de su expediente.</p>
+    <button class="btn">Ver detalle de identidad</button>
+  </section>
+  <h2>Panorama general</h2>
+  <section class="grid">
+    <article class="card"><div class="row"><h3>Identidad</h3><span class="badge v">Al día</span></div><p>Documento nacional vigente</p></article>
+    <article class="card"><div class="row"><h3>Trabajo y Seguridad Social</h3><span class="badge a">En proceso</span></div><p>Aporte de enero en validación</p></article>
+    <article class="card"><div class="row"><h3>Impuestos y Obligaciones</h3><span class="badge r">Pendiente</span></div><p>Declaración anual sin presentar</p></article>
+    <article class="card"><div class="row"><h3>Notificaciones oficiales</h3><span class="badge r">Pendiente</span></div><p>2 comunicaciones sin abrir</p></article>
+  </section>
+  <h2>Trazabilidad y auditoría</h2>
+  <section class="timeline"><p><strong>12/03/2026 08:31</strong> · Consulta realizada con su autorización</p></section>
+</div>
+</body>
+</html>
